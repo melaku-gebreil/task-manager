@@ -3,13 +3,7 @@
 
 import React, { useEffect } from "react";
 
-/**
- * Modal
- * @prop {boolean}  isOpen  - Controls visibility
- * @prop {Function} onClose - Called when overlay or ESC pressed
- * @prop {string}   title   - Modal heading
- * @prop {ReactNode} children
- */
+
 const Modal = ({ isOpen, onClose, title, children }) => {
   // Close on Escape key
   useEffect(() => {

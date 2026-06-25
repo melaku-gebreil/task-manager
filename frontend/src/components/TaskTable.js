@@ -3,13 +3,7 @@
 
 import React from "react";
 
-/**
- * TaskTable
- * @prop {Array}    tasks        - Array of task objects from API
- * @prop {Function} onEdit       - Called with task object to open edit modal
- * @prop {Function} onDelete     - Called with task._id
- * @prop {Function} onToggleStatus - Called with task object to flip status
- */
+
 const TaskTable = ({ tasks, onEdit, onDelete, onToggleStatus }) => {
   if (tasks.length === 0) {
     return (

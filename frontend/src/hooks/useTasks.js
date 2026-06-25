@@ -9,14 +9,7 @@ import {
   deleteTask,
 } from "../services/taskService";
 
-/**
- * useTasks — manages the full lifecycle of tasks:
- *  - Loading from API
- *  - Adding, editing, deleting
- *  - Search filtering (debounced)
- *
- * @returns {Object} Task state and action handlers
- */
+
 const useTasks = () => {
   const [tasks, setTasks] = useState([]);
   const [loading, setLoading] = useState(false);

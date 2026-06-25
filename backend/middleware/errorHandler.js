@@ -1,15 +1,6 @@
 // middleware/errorHandler.js
 // Centralized error handling middleware for Express
 
-/**
- * Global error handler.
- * Catches errors thrown or passed via next(err) from any route.
- *
- * @param {Error} err   - The error object
- * @param {Object} req  - Express request
- * @param {Object} res  - Express response
- * @param {Function} next - Express next function
- */
 const errorHandler = (err, req, res, next) => {
   let statusCode = res.statusCode === 200 ? 500 : res.statusCode;
   let message = err.message;

@@ -3,19 +3,7 @@
 
 const mongoose = require("mongoose");
 
-/**
- * Task Schema
- *
- * Collection: tasks
- *
- * Fields:
- *  - title       {String}   Required. Brief heading of the task.
- *  - description {String}   Required. Detailed explanation of the task.
- *  - status      {String}   "Pending" | "Completed". Defaults to "Pending".
- *  - dueDate     {Date}     Required. Deadline for the task.
- *  - createdAt   {Date}     Auto-set on document creation.
- *  - updatedAt   {Date}     Auto-updated on every save.
- */
+
 const taskSchema = new mongoose.Schema(
   {
     title: {

@@ -3,13 +3,7 @@
 
 import React, { useState, useEffect } from "react";
 
-/**
- * TaskForm
- * @prop {Object|null} task   - If provided, pre-fills form for editing
- * @prop {Function}   onSubmit - Called with form data object
- * @prop {Function}   onCancel - Called when user cancels
- * @prop {boolean}   loading   - Disables submit while saving
- */
+
 const TaskForm = ({ task, onSubmit, onCancel, loading }) => {
   const [form, setForm] = useState({
     title: "",

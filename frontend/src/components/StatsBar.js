@@ -3,10 +3,7 @@
 
 import React from "react";
 
-/**
- * StatsBar
- * @prop {Array} tasks - Current task list
- */
+
 const StatsBar = ({ tasks }) => {
   const total = tasks.length;
   const completed = tasks.filter((t) => t.status === "Completed").length;

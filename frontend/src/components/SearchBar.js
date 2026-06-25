@@ -3,11 +3,7 @@
 
 import React from "react";
 
-/**
- * SearchBar
- * @prop {string}   value    - Current search string
- * @prop {Function} onChange - Called with new string value
- */
+
 const SearchBar = ({ value, onChange }) => (
   <div className="relative flex-1 max-w-md">
     <svg
